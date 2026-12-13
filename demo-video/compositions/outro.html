@@ -1,0 +1,81 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      font-family: "Inter", sans-serif;
+      background: #0F766E;
+    }
+    .outro-card {
+      position: absolute;
+      top: 430px;
+      left: 140px;
+      width: 800px;
+      text-align: center;
+    }
+    .outro-badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.16);
+      color: #CCFBF1;
+      font-size: 28px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      padding: 12px 24px;
+      border-radius: 999px;
+      margin-bottom: 32px;
+    }
+    .outro-title {
+      color: #FFFFFF;
+      font-size: 74px;
+      font-weight: 800;
+      line-height: 1.08;
+      letter-spacing: -0.03em;
+      margin-bottom: 24px;
+    }
+    .outro-sub {
+      color: #CCFBF1;
+      font-size: 34px;
+      font-weight: 700;
+      line-height: 1.35;
+    }
+  </style>
+
+  <div id="root" data-composition-id="outro" data-width="1080" data-height="1920">
+    <div id="outro-card" class="outro-card">
+      <div id="outro-badge" class="outro-badge">NHM FRONTLINE TRIAGE</div>
+      <h2 id="outro-title" class="outro-title">ASHA Voice<br />Logbook</h2>
+      <p id="outro-sub" class="outro-sub">
+        Trilingual AI • Deterministic Rules<br />Offline SQLite
+      </p>
+    </div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo(
+      "#root",
+      { y: 120, opacity: 0 },
+      { y: 0, opacity: 1, duration: 0.38, ease: "power3.out" },
+      0,
+    );
+    tl.fromTo(
+      "#outro-badge",
+      { opacity: 0, y: 20 },
+      { opacity: 1, y: 0, duration: 0.3, ease: "power3.out" },
+      0.16,
+    );
+    tl.fromTo(
+      "#outro-title",
+      { opacity: 0, scale: 0.94 },
+      { opacity: 1, scale: 1, duration: 0.36, ease: "power3.out" },
+      0.28,
+    );
+    tl.fromTo(
+      "#outro-sub",
+      { opacity: 0, y: 16 },
+      { opacity: 1, y: 0, duration: 0.34, ease: "power3.out" },
+      0.52,
+    );
+    window.__timelines["outro"] = tl;
+  </script>
+</template>

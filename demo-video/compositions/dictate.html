@@ -1,0 +1,125 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      font-family: "Inter", sans-serif;
+    }
+    .dictate-headline {
+      position: absolute;
+      top: 252px;
+      left: 140px;
+      width: 800px;
+      text-align: center;
+      font-size: 46px;
+      font-weight: 800;
+      line-height: 1.15;
+      letter-spacing: -0.025em;
+      color: #0F172A;
+    }
+    .dictate-accent {
+      color: #0F766E;
+    }
+    .phone-frame {
+      position: absolute;
+      top: 374px;
+      left: 358px;
+      width: 364px;
+      height: 762px;
+      background: #0F172A;
+      border-radius: 42px;
+      padding: 10px;
+      box-shadow: 0 24px 60px rgba(15, 23, 42, 0.22);
+    }
+    .phone-screen {
+      width: 100%;
+      height: 100%;
+      border-radius: 32px;
+      overflow: hidden;
+      background: #F1F5F9;
+    }
+    .phone-screen img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+    }
+    .mic-pulse {
+      position: absolute;
+      top: 682px;
+      left: 496px;
+      width: 88px;
+      height: 88px;
+      border-radius: 44px;
+      border: 4px solid #0F766E;
+      opacity: 0;
+      pointer-events: none;
+    }
+    .lang-callout {
+      position: absolute;
+      top: 620px;
+      left: 738px;
+      width: 194px;
+      background: #0F766E;
+      color: #FFFFFF;
+      padding: 12px 16px;
+      border-radius: 14px;
+      font-size: 28px;
+      font-weight: 800;
+      line-height: 1.25;
+      box-shadow: 0 12px 28px rgba(15, 118, 110, 0.28);
+      opacity: 0;
+    }
+  </style>
+
+  <div id="root" data-composition-id="dictate" data-width="1080" data-height="1920">
+    <h2 id="dictate-headline" class="dictate-headline">
+      Marathi, Hindi &amp; English<br /><span class="dictate-accent">Live Dictation</span>
+    </h2>
+
+    <div id="dictate-phone" class="phone-frame">
+      <div class="phone-screen">
+        <img src="assets/screens/02-voice-recorder.png" alt="Live Voice Recorder" />
+      </div>
+    </div>
+
+    <div id="dictate-pulse" class="mic-pulse"></div>
+    <div id="dictate-callout" class="lang-callout">Native Script Preserved</div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo(
+      "#dictate-headline",
+      { opacity: 0, y: 16 },
+      { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" },
+      0,
+    );
+    tl.fromTo(
+      "#dictate-phone",
+      { opacity: 0, scale: 0.94 },
+      { opacity: 1, scale: 1, duration: 0.45, ease: "power3.out" },
+      0.05,
+    );
+    // Single clean mic pulse wave while voice mentions Gemini Transcribe Live
+    tl.fromTo(
+      "#dictate-pulse",
+      { opacity: 0.75, scale: 0.9 },
+      { opacity: 0, scale: 1.45, duration: 0.9, ease: "power2.out" },
+      1.1,
+    );
+    tl.fromTo(
+      "#dictate-pulse",
+      { opacity: 0.75, scale: 0.9 },
+      { opacity: 0, scale: 1.45, duration: 0.9, ease: "power2.out", immediateRender: false },
+      3.55,
+    );
+    tl.fromTo(
+      "#dictate-callout",
+      { opacity: 0, x: 24 },
+      { opacity: 1, x: 0, duration: 0.38, ease: "power3.out" },
+      3.65,
+    );
+    window.__timelines["dictate"] = tl;
+  </script>
+</template>

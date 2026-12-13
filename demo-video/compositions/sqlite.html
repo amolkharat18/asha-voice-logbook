@@ -1,0 +1,101 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      font-family: "Inter", sans-serif;
+    }
+    .sqlite-headline {
+      position: absolute;
+      top: 252px;
+      left: 140px;
+      width: 800px;
+      text-align: center;
+      font-size: 46px;
+      font-weight: 800;
+      line-height: 1.15;
+      letter-spacing: -0.025em;
+      color: #0F172A;
+    }
+    .sqlite-accent {
+      color: #0F766E;
+    }
+    .phone-frame {
+      position: absolute;
+      top: 374px;
+      left: 358px;
+      width: 364px;
+      height: 762px;
+      background: #0F172A;
+      border-radius: 42px;
+      padding: 10px;
+      box-shadow: 0 24px 60px rgba(15, 23, 42, 0.22);
+    }
+    .phone-screen {
+      width: 100%;
+      height: 100%;
+      border-radius: 32px;
+      overflow: hidden;
+      background: #F1F5F9;
+      position: relative;
+    }
+    .screen-layer {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+    }
+    #sqlite-alerts-img {
+      opacity: 0;
+    }
+  </style>
+
+  <div id="root" data-composition-id="sqlite" data-width="1080" data-height="1920">
+    <h2 id="sqlite-headline" class="sqlite-headline">
+      Offline <span class="sqlite-accent">SQLite</span><br />Logbook &amp; Alerts
+    </h2>
+
+    <div id="sqlite-phone" class="phone-frame">
+      <div class="phone-screen">
+        <img
+          id="sqlite-logbook-img"
+          class="screen-layer"
+          src="assets/screens/05-logbook.png"
+          alt="My Logbook"
+        />
+        <img
+          id="sqlite-alerts-img"
+          class="screen-layer"
+          src="assets/screens/04-alerts.png"
+          alt="High Risk Alerts"
+        />
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo(
+      "#sqlite-headline",
+      { opacity: 0, y: 16 },
+      { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" },
+      0,
+    );
+    tl.fromTo(
+      "#sqlite-phone",
+      { opacity: 0, x: -44 },
+      { opacity: 1, x: 0, duration: 0.42, ease: "power3.out" },
+      0.05,
+    );
+    // Crossfade inside phone screen when voice says "and pins urgent alerts" (global 28.0s -> local 3.0s)
+    tl.fromTo(
+      "#sqlite-alerts-img",
+      { opacity: 0 },
+      { opacity: 1, duration: 0.35, ease: "power2.inOut" },
+      2.9,
+    );
+    window.__timelines["sqlite"] = tl;
+  </script>
+</template>

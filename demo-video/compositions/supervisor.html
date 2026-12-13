@@ -1,0 +1,116 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      font-family: "Inter", sans-serif;
+      background: radial-gradient(circle at 50% 35%, #DBEAFE 0%, #F1F5F9 72%);
+    }
+    .sup-headline {
+      position: absolute;
+      top: 266px;
+      left: 140px;
+      width: 800px;
+      text-align: center;
+      font-size: 46px;
+      font-weight: 800;
+      line-height: 1.15;
+      letter-spacing: -0.025em;
+      color: #0F172A;
+    }
+    .sup-accent {
+      color: #1D4ED8;
+    }
+    .phone-frame {
+      position: absolute;
+      top: 374px;
+      left: 358px;
+      width: 364px;
+      height: 762px;
+      background: #0F172A;
+      border-radius: 42px;
+      padding: 10px;
+      box-shadow: 0 24px 60px rgba(15, 23, 42, 0.22);
+    }
+    .phone-screen {
+      width: 100%;
+      height: 100%;
+      border-radius: 32px;
+      overflow: hidden;
+      background: #F1F5F9;
+      position: relative;
+    }
+    .screen-layer {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+    }
+    #sup-overview-img,
+    #sup-export-img {
+      opacity: 0;
+    }
+  </style>
+
+  <div id="root" data-composition-id="supervisor" data-width="1080" data-height="1920">
+    <h2 id="sup-headline" class="sup-headline">
+      PHC <span class="sup-accent">Triage</span> &amp; CSV Export
+    </h2>
+
+    <div id="sup-phone" class="phone-frame">
+      <div class="phone-screen">
+        <img
+          id="sup-triage-img"
+          class="screen-layer"
+          src="assets/screens/06-supervisor-triage.png"
+          alt="Supervisor Triage"
+        />
+        <img
+          id="sup-overview-img"
+          class="screen-layer"
+          src="assets/screens/07-supervisor-overview.png"
+          alt="Supervisor Overview"
+        />
+        <img
+          id="sup-export-img"
+          class="screen-layer"
+          src="assets/screens/08-supervisor-export.png"
+          alt="PHC CSV Export"
+        />
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo(
+      "#sup-headline",
+      { opacity: 0, y: 16 },
+      { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" },
+      0,
+    );
+    tl.fromTo(
+      "#sup-phone",
+      { opacity: 0, scale: 0.95 },
+      { opacity: 1, scale: 1, duration: 0.42, ease: "power3.out" },
+      0.05,
+    );
+    // Switch to Ward & Category Overview on "escalates referrals" (local ~3.65s)
+    tl.fromTo(
+      "#sup-overview-img",
+      { opacity: 0 },
+      { opacity: 1, duration: 0.28, ease: "power2.inOut" },
+      3.55,
+    );
+    // Switch to PHC Report Export on "and exports a CSV report" (local ~5.15s)
+    tl.fromTo(
+      "#sup-export-img",
+      { opacity: 0 },
+      { opacity: 1, duration: 0.28, ease: "power2.inOut" },
+      5.1,
+    );
+    window.__timelines["supervisor"] = tl;
+  </script>
+</template>

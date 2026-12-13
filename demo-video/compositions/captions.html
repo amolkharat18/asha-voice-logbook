@@ -1,0 +1,113 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      font-family: "Inter", sans-serif;
+      pointer-events: none;
+    }
+    .cap-group {
+      position: absolute;
+      top: 1152px;
+      left: 140px;
+      width: 800px;
+      padding: 0 20px;
+      text-align: center;
+      overflow: visible;
+      opacity: 0;
+      visibility: hidden;
+    }
+    .cap-pill {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.94);
+      color: #0F172A;
+      font-size: 40px;
+      font-weight: 800;
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+      padding: 14px 26px;
+      border-radius: 16px;
+      box-shadow: 0 10px 28px rgba(15, 23, 42, 0.10);
+    }
+    .em-teal { color: #0F766E; }
+    .em-red { color: #DC2626; }
+    .em-blue { color: #1D4ED8; }
+  </style>
+
+  <div id="root" data-composition-id="captions" data-width="1080" data-height="1920">
+    <div id="cg-01" class="cap-group"><span class="cap-pill">One home visit.</span></div>
+    <div id="cg-02" class="cap-group"><span class="cap-pill"><span class="em-teal">Three</span> languages.</span></div>
+    <div id="cg-03" class="cap-group"><span class="cap-pill"><span class="em-red">Zero</span> delay.</span></div>
+
+    <div id="cg-04" class="cap-group"><span class="cap-pill">Sunita opens</span></div>
+    <div id="cg-05" class="cap-group"><span class="cap-pill"><span class="em-teal">ASHA Voice Logbook</span></span></div>
+    <div id="cg-06" class="cap-group"><span class="cap-pill">and signs in with <span class="em-teal">one tap.</span></span></div>
+
+    <div id="cg-07" class="cap-group"><span class="cap-pill">She dictates in <span class="em-teal">Marathi,</span></span></div>
+    <div id="cg-08" class="cap-group"><span class="cap-pill">Hindi, or English.</span></div>
+    <div id="cg-09" class="cap-group"><span class="cap-pill"><span class="em-teal">Gemini Transcribe Live</span></span></div>
+    <div id="cg-10" class="cap-group"><span class="cap-pill">keeps every clinical term exact.</span></div>
+
+    <div id="cg-11" class="cap-group"><span class="cap-pill"><span class="em-red">Deterministic</span> clinical rules</span></div>
+    <div id="cg-12" class="cap-group"><span class="cap-pill">catch <span class="em-red">pre-eclampsia risk:</span></span></div>
+    <div id="cg-13" class="cap-group"><span class="cap-pill"><span class="em-red">high blood pressure,</span></span></div>
+    <div id="cg-14" class="cap-group"><span class="cap-pill">anemia, and danger signs.</span></div>
+
+    <div id="cg-15" class="cap-group"><span class="cap-pill">One tap saves offline</span></div>
+    <div id="cg-16" class="cap-group"><span class="cap-pill">to <span class="em-teal">SQLite</span></span></div>
+    <div id="cg-17" class="cap-group"><span class="cap-pill">and pins <span class="em-red">urgent alerts.</span></span></div>
+
+    <div id="cg-18" class="cap-group"><span class="cap-pill">The <span class="em-blue">PHC supervisor</span> triages,</span></div>
+    <div id="cg-19" class="cap-group"><span class="cap-pill"><span class="em-blue">escalates</span> referrals,</span></div>
+    <div id="cg-20" class="cap-group"><span class="cap-pill">and exports a <span class="em-blue">CSV report.</span></span></div>
+
+    <div id="cg-21" class="cap-group"><span class="cap-pill"><span class="em-teal">ASHA Voice Logbook.</span></span></div>
+    <div id="cg-22" class="cap-group"><span class="cap-pill">Built for <span class="em-teal">frontline care.</span></span></div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const cues = [
+      ["#cg-01", 0.15, 1.25],
+      ["#cg-02", 1.65, 2.7],
+      ["#cg-03", 2.92, 4.0],
+      ["#cg-04", 4.35, 5.48],
+      ["#cg-05", 5.58, 6.9],
+      ["#cg-06", 7.04, 8.68],
+      ["#cg-07", 9.25, 11.42],
+      ["#cg-08", 11.54, 12.42],
+      ["#cg-09", 12.62, 14.22],
+      ["#cg-10", 14.34, 16.9],
+      ["#cg-11", 17.35, 19.0],
+      ["#cg-12", 19.12, 21.42],
+      ["#cg-13", 21.68, 22.72],
+      ["#cg-14", 22.88, 24.78],
+      ["#cg-15", 25.2, 27.14],
+      ["#cg-16", 27.18, 28.25],
+      ["#cg-17", 28.38, 30.58],
+      ["#cg-18", 31.05, 34.42],
+      ["#cg-19", 34.68, 35.92],
+      ["#cg-20", 36.14, 38.32],
+      ["#cg-21", 38.8, 40.38],
+      ["#cg-22", 40.66, 42.45],
+    ];
+
+    for (const [id, start, end] of cues) {
+      tl.set(id, { visibility: "visible" }, start);
+      tl.fromTo(
+        id,
+        { opacity: 0, y: 14 },
+        { opacity: 1, y: 0, duration: 0.12, ease: "power2.out" },
+        start,
+      );
+      tl.to(
+        id,
+        { opacity: 0, duration: 0.12, ease: "power2.in" },
+        end - 0.12,
+      );
+      tl.set(id, { opacity: 0, visibility: "hidden" }, end);
+    }
+
+    window.__timelines["captions"] = tl;
+  </script>
+</template>

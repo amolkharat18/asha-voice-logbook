@@ -1,0 +1,17 @@
+{
+  "provider": "gemini",
+  "tts_model": "gemini-3.8-flash-tts",
+  "voice": "Kore",
+  "lang": "en",
+  "style": "Warm, clear, confident product narrator. Moderate pace with crisp articulation and a short natural pause at sentence breaks.",
+  "lines": [
+    {
+      "id": "outro",
+      "text": "ASHA Voice Logbook. Built for frontline care.",
+      "sfx": ["pop"]
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  }
+}

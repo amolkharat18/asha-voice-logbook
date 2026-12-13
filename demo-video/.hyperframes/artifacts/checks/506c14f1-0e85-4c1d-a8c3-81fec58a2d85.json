@@ -1,0 +1,373 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "filesScanned": 9
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 8,
+    "infoCount": 0,
+    "findings": [
+      {
+        "selector": "#hook-headline",
+        "dataAttributes": {},
+        "sourceFile": "compositions/hook.html",
+        "bbox": {
+          "x": 357.34,
+          "y": 249,
+          "width": 365.32,
+          "height": 112.75
+        },
+        "time": 2.444,
+        "rect": {
+          "left": 357.34,
+          "top": 249,
+          "right": 722.66,
+          "bottom": 361.75,
+          "width": 365.32,
+          "height": 112.75
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "One Home Visit. Zero Delay.",
+        "message": "<h1> \"One Home Visit. Zero Delay.\" is outside the safe area: Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 2.444,
+        "lastSeen": 2.444,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.444
+        ]
+      },
+      {
+        "selector": "#login-headline",
+        "dataAttributes": {},
+        "sourceFile": "compositions/login.html",
+        "bbox": {
+          "x": 338.02,
+          "y": 263,
+          "width": 403.96,
+          "height": 59
+        },
+        "time": 7.333,
+        "rect": {
+          "left": 338.02,
+          "top": 263,
+          "right": 741.98,
+          "bottom": 322,
+          "width": 403.96,
+          "height": 59
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Role Sign-In 1-Tap",
+        "message": "<h2> \"Role Sign-In 1-Tap\" is outside the safe area: Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 7.333,
+        "lastSeen": 7.333,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          7.333
+        ]
+      },
+      {
+        "selector": "#captions",
+        "dataAttributes": {
+          "data-composition-file": "compositions/captions.html",
+          "data-composition-id": "captions",
+          "data-start": "0",
+          "data-track-index": "2",
+          "data-track-kind": "captions",
+          "data-width": "1080",
+          "data-height": "1920",
+          "data-hf-authored-duration": "44"
+        },
+        "sourceFile": "compositions/captions.html",
+        "bbox": {
+          "x": 299.09,
+          "y": 1165,
+          "width": 481.82,
+          "height": 49
+        },
+        "time": 7.333,
+        "rect": {
+          "left": 299.09,
+          "top": 1165,
+          "right": 780.91,
+          "bottom": 1214,
+          "width": 481.82,
+          "height": 49
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "and signs in with one tap.",
+        "message": "<div> \"and signs in with one tap.\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 7.333,
+        "lastSeen": 36.667,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          7.333,
+          31.778,
+          36.667
+        ]
+      },
+      {
+        "selector": "#dictate-headline",
+        "dataAttributes": {},
+        "sourceFile": "compositions/dictate.html",
+        "bbox": {
+          "x": 284.22,
+          "y": 250,
+          "width": 511.56,
+          "height": 108.89
+        },
+        "time": 12.222,
+        "rect": {
+          "left": 284.22,
+          "top": 250,
+          "right": 795.78,
+          "bottom": 358.89,
+          "width": 511.56,
+          "height": 108.89
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Marathi, Hindi & English Live Dictation",
+        "message": "<h2> \"Marathi, Hindi & English Live Dictation\" is outside the safe area: Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 12.222,
+        "lastSeen": 17.111,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          12.222,
+          17.111
+        ]
+      },
+      {
+        "selector": "#dictate-callout",
+        "dataAttributes": {},
+        "sourceFile": "compositions/dictate.html",
+        "bbox": {
+          "x": 754,
+          "y": 632,
+          "width": 142.53,
+          "height": 104
+        },
+        "time": 17.111,
+        "rect": {
+          "left": 754,
+          "top": 632,
+          "right": 896.53,
+          "bottom": 736,
+          "width": 142.53,
+          "height": 104
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Native Script Preserved",
+        "message": "<div> \"Native Script Preserved\" is outside the safe area: YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 17.111,
+        "lastSeen": 17.111,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          17.111
+        ]
+      },
+      {
+        "selector": "#risk-headline",
+        "dataAttributes": {},
+        "sourceFile": "compositions/risk.html",
+        "bbox": {
+          "x": 329.38,
+          "y": 250,
+          "width": 421.23,
+          "height": 108.89
+        },
+        "time": 22,
+        "rect": {
+          "left": 329.38,
+          "top": 250,
+          "right": 750.61,
+          "bottom": 358.89,
+          "width": 421.23,
+          "height": 108.89
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Deterministic Clinical Risk Engine",
+        "message": "<h2> \"Deterministic Clinical Risk Engine\" is outside the safe area: Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 22,
+        "lastSeen": 22,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          22
+        ]
+      },
+      {
+        "selector": "#sqlite-headline",
+        "dataAttributes": {},
+        "sourceFile": "compositions/sqlite.html",
+        "bbox": {
+          "x": 354.7,
+          "y": 250,
+          "width": 370.58,
+          "height": 108.89
+        },
+        "time": 26.889,
+        "rect": {
+          "left": 354.7,
+          "top": 250,
+          "right": 725.28,
+          "bottom": 358.89,
+          "width": 370.58,
+          "height": 108.89
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Offline Logbook & Alerts SQLite",
+        "message": "<h2> \"Offline Logbook & Alerts SQLite\" is outside the safe area: Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 26.889,
+        "lastSeen": 26.889,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          26.889
+        ]
+      },
+      {
+        "selector": "#sup-headline",
+        "dataAttributes": {},
+        "sourceFile": "compositions/supervisor.html",
+        "bbox": {
+          "x": 270.02,
+          "y": 264,
+          "width": 539.95,
+          "height": 56
+        },
+        "time": 31.778,
+        "rect": {
+          "left": 270.02,
+          "top": 264,
+          "right": 809.97,
+          "bottom": 320,
+          "width": 539.95,
+          "height": 56
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "PHC & CSV Export Triage",
+        "message": "<h2> \"PHC & CSV Export Triage\" is outside the safe area: Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 31.778,
+        "lastSeen": 36.667,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          31.778,
+          36.667
+        ]
+      }
+    ],
+    "duration": 44,
+    "samples": [
+      2.444,
+      7.333,
+      12.222,
+      17.111,
+      22,
+      26.889,
+      31.778,
+      36.667,
+      41.556,
+      43.967
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 8,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      2.444,
+      12.222,
+      22,
+      31.778,
+      41.556
+    ],
+    "checked": 20,
+    "passed": 20
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 352
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

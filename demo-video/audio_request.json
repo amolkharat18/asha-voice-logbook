@@ -1,0 +1,47 @@
+{
+  "provider": "gemini",
+  "tts_model": "gemini-3.8-flash-tts",
+  "voice": "Kore",
+  "lang": "en",
+  "style": "Warm, clear, confident product narrator. Moderate pace with crisp articulation and a short natural pause at sentence breaks.",
+  "lines": [
+    {
+      "id": "hook",
+      "text": "One home visit. Three languages. Zero delay.",
+      "sfx": ["pop"]
+    },
+    {
+      "id": "login",
+      "text": "Sunita opens ASHA Voice Logbook and signs in with one tap.",
+      "sfx": ["ui click"]
+    },
+    {
+      "id": "dictate",
+      "text": "She dictates in Marathi, Hindi, or English. Gemini Transcribe Live keeps every clinical term exact.",
+      "sfx": ["whoosh"]
+    },
+    {
+      "id": "risk",
+      "text": "Deterministic clinical rules immediately catch pre-eclampsia risk: high blood pressure, anemia, and danger signs.",
+      "sfx": ["pop"]
+    },
+    {
+      "id": "sqlite",
+      "text": "One tap saves the visit offline to SQLite and pins urgent alerts for follow-up.",
+      "sfx": ["ui click"]
+    },
+    {
+      "id": "supervisor",
+      "text": "The PHC supervisor triages across wards, escalates referrals, and exports a CSV report.",
+      "sfx": ["whoosh"]
+    },
+    {
+      "id": "outro",
+      "text": "ASHA Voice Logbook. Built for frontline care.",
+      "sfx": ["pop"]
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  }
+}
